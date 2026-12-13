@@ -2,6 +2,7 @@
 struct Foo {}
 
 impl Foo {
+    const DONT_EXPORT_FIRST: i32 = 5;
     pub const GA: i32 = 10;
     pub const BU: &'static str = "hello world";
     pub const ZO: f32 = 3.14;
